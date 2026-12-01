@@ -57,6 +57,11 @@ const Footer = () => {
                   What Is My Land Worth?
                 </a>
               </li>
+              <li>
+                <a href="/sell-brownfield-land/" className="opacity-90 hover:opacity-100 transition-opacity">
+                  Selling a Brownfield Site
+                </a>
+              </li>
             </ul>
           </div>
 
